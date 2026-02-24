@@ -1,0 +1,19 @@
+cat <<EOT >> .gitignore
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.env
+
+# RAG 本地向量索引与大文件（这步最关键，防止把几个G的索引传上去卡死）
+.byaldi/
+*.pt
+*.safetensors
+
+# 输出的临时图片 (可选，但建议把具有代表性的 heatmap_demo.png 留下放到 README 里)
+# outputs/
+EOT
